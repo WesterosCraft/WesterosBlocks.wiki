@@ -1,4 +1,4 @@
-Block Type
+# Custom Block Types
 All block types in WesterosBlocks share a set of common properties defined in the base Block schema. These properties are inherited by every specific block type (e.g., solid, door, crop, etc.). Below is a detailed explanation of these shared properties.
 
 Property | Type | Description | Default Value | Required
