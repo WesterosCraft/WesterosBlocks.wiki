@@ -2,8 +2,6 @@
 
 This page details all available block types and their specific properties.
 
-## Simple Block Types
-
 ### Solid Block (`solid`)
 Basic full block with customizable textures for each face.
 
@@ -53,8 +51,6 @@ Wood log block with special orientation properties.
 }
 ```
 
-## Building Blocks
-
 ### Stairs (`stair`)
 Stair block that requires a model block reference.
 
@@ -95,8 +91,6 @@ Connection-aware wall block.
 ```
 
 Optional: `overlayTextures`
-
-## Interactive Blocks
 
 ### Door (`door`)
 Two-block high door with open/close states.
@@ -144,9 +138,6 @@ Single-block door that can be placed on any face.
   "type": "locked:true"
 }
 ```
-
-## Decoration Blocks
-
 ### Torch (`torch`)
 Wall or floor torch with light emission.
 
@@ -200,9 +191,6 @@ Tree leaves with decay and transparency.
   "type": "better-foliage,no-decay"
 }
 ```
-
-## Special Blocks
-
 ### Sound (`sound`)
 Block that can play sounds.
 
