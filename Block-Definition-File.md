@@ -1,6 +1,6 @@
 # Block Definition File Reference
 
-This page covers all the properties you can use when defining blocks in your WesterosBlocks.json file.
+This page covers all the properties you can use when defining blocks in the WesterosBlocks mod.
 
 ## Base Block Properties
 
