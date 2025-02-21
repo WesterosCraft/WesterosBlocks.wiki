@@ -30,99 +30,16 @@ These properties are available for all block types:
 
 ### Material Types
 
-Available materials:
-- air
-- grass
-- ground
-- wood
-- rock
-- iron
-- anvil
-- water
-- lava
-- leaves
-- plants
-- vine
-- sponge
-- cloth
-- fire
-- sand
-- glass
-- tnt
-- coral
-- ice
-- snow
-- craftedSnow
-- cactus
-- clay
-- portal
-- cake
-- web
-- piston
-- decoration
-- stone
-
+Available materials: air, grass, ground, wood, rock, iron, anvil, water, lava, leaves, plants, vine, sponge, cloth, fire, sand, glass, tnt, coral, ice, snow, craftedSnow, cactus, clay, portal, cake, web, piston, decoration, stone
 ### Step Sounds
 
-Available step sounds:
-- powder
-- wood
-- gravel
-- grass
-- stone
-- metal
-- glass
-- cloth
-- sand
-- snow
-- ladder
-- anvil
-- plant
-- slime
+Step Sounds
+Available step sounds: powder, wood, gravel, grass, stone, metal, glass, cloth, sand, snow, ladder, anvil, plant, slime
 
 ### Creative Tabs
 
-Standard Minecraft tabs:
-- buildingBlocks
-- decorations
-- redstone
-- transportation
-- misc
-- food
-- tools
-- combat
-- brewing
-- materials
-
-WesterosBlocks custom tabs:
-- WesterosBrick
-- WesterosCobbleStone
-- WesterosSandstone
-- WesterosMarblePlaster
-- WesterosTimberFrame
-- WesterosRoofing
-- WesterosWoodPlanks
-- WesterosPanellingCarvings
-- WesterosMetal
-- WesterosWindowsGlass
-- WesterosClothFibers
-- WesterosFurniture
-- WesterosLighting
-- WesterosToolBlocks
-- WesterosFoodBlocks
-- WesterosDecor
-- WesterosTerrainSets
-- WesterosGrassDirt
-- WesterosSandGravel
-- WesterosLogs
-- WesterosLeaves
-- WesterosGrassesShrubs
-- WesterosFlowers
-- WesterosCropsHerbs
-- WesterosWaterAir
-- WesterosUtility
-- WesterosSounds
-- WesterosDoNotUse
+**Vanilla Minecraft tabs:** buildingBlocks, decorations, redstone, transportation, misc, food, tools, combat, brewing, materials
+**WesterosBlocks tabs:** WesterosBrick, WesterosCobbleStone, WesterosSandstone, WesterosMarblePlaster, WesterosTimberFrame, WesterosRoofing, WesterosWoodPlanks, WesterosPanellingCarvings, WesterosMetal, WesterosWindowsGlass, WesterosClothFibers, WesterosFurniture, WesterosLighting, WesterosToolBlocks, WesterosFoodBlocks, WesterosDecor, WesterosTerrainSets, WesterosGrassDirt, WesterosSandGravel, WesterosLogs, WesterosLeaves, WesterosGrassesShrubs, WesterosFlowers, WesterosCropsHerbs, WesterosWaterAir, WesterosUtility, WesterosSounds, WesterosDoNotUse
 
 ## Harvest Properties
 
