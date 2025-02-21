@@ -292,6 +292,17 @@ Block that can play sounds.
   "type": "period:30,random-add:10"
 }
 ```
+```
+### Particle(`particle`)
+Block that can emit particles.
+
+```json
+{
+  "blockName": "wildfire_particle_emitter",
+  "blockType": "particle",
+  "particle": ["wildfire"],
+}
+```
 
 ### Beacon (`beacon`)
 Complex block with multiple parts.
