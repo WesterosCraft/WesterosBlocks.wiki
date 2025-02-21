@@ -11,7 +11,7 @@ These properties are available for all block types:
 | Property | Description |
 |----------|-------------|
 | `blockName` | Name of block type (must be lowercase). Full name will be 'westerosblocks:' plus this name |
-| `blockType` | Type of block being defined (see [Block Types](Block-Types)) |
+| `blockType` | Type of block being defined (see [Custom-Block-Types](Custom-Block-Types)) |
 | `label` | Display name for the block |
 | `creativeTab` | Which creative tab the block appears in |
 | `material` | Type of material for the block |
