@@ -7,11 +7,17 @@ Basic full block with customizable textures for each face.
 
 ```json
 {
-  "blockType": "solid",
-  "textures": [
-    "bottom", "top", "north", 
-    "south", "west", "east"
-  ]
+    "blockName": "6sided_birch",
+    "blockType": "solid",
+    "hardness": 2,
+    "stepSound": "wood",
+    "material": "wood",
+    "resistance": 5,
+    "creativeTab": "westeros_logs_tab",
+    "label": "6-Sided Birch",
+    "textures": [
+        "bark/birch/side"
+    ]
 }
 ```
 
@@ -22,8 +28,17 @@ Falling block that behaves like sand.
 
 ```json
 {
-  "blockType": "sand",
-  "textures": ["texture"]
+    "blockName": "sand_skeleton",
+    "blockType": "sand",
+    "hardness": 0.5,
+    "stepSound": "sand",
+    "material": "sand",
+    "creativeTab": "westeros_sand_gravel_tab",
+    "label": "Sand Skeleton",
+    "colorMult": "textures/colormap/sand",
+    "textures": [
+        "sand_block/sand_skeleton"
+    ]
 }
 ```
 
@@ -44,10 +59,30 @@ Wood log block with special orientation properties.
 
 ```json
 {
-  "blockType": "log",
-  "textures": [
-    "bottom", "top", "side"
-  ]
+    "blockName": "weirwood_face_1",
+    "blockType": "log",
+    "stepSound": "wood",
+    "material": "wood",
+    "harvestLevel": [
+        {
+            "tool": "axe",
+            "level": 1
+        }
+    ],
+    "creativeTab": "westeros_logs_tab",
+    "label": "Weirwood Face 1",
+    "textures": [
+        "bark/weirwood/face_1",
+        "bark/weirwood/face_1",
+        "bark/weirwood/side"
+    ],
+    "display": {
+        "gui": {
+            "rotation": [ -70, 0, 150 ],
+            "translation": [ 0, 0, 0],
+            "scale":[ 0.625, 0.625, 0.625 ]
+        }
+    }
 }
 ```
 
@@ -56,9 +91,25 @@ Stair block that requires a model block reference.
 
 ```json
 {
-  "blockType": "stair",
-  "modelBlockName": "base_block",
-  "isCustomModel": false
+    "blockName": "stacked_bones_stairs",
+    "blockType": "stair",
+    "stepSound": "stone",
+    "material": "rock",
+    "harvestLevel": [
+        {
+            "tool": "axe",
+            "level": 1
+        }
+    ],
+    "creativeTab": "westeros_misc_tab",
+    "type": "unconnect:false,no-uvlock",
+    "label": "Stacked Bones Stairs",
+    "isCustomModel": true,
+    "textures": [
+        "stacked_bones/bone_stacked_front",
+        "stacked_bones/bone_stacked_front",
+        "stacked_bones/bone_stacked_rotated"
+    ]
 }
 ```
 
@@ -69,10 +120,25 @@ Half-height block.
 
 ```json
 {
-  "blockType": "slab",
-  "textures": [
-    "bottom", "top", "side"
-  ]
+    "blockName": "apple_basket_slab",
+    "blockType": "slab",
+    "hardness": 2,
+    "stepSound": "cloth",
+    "material": "wood",
+    "resistance": 2,
+    "harvestLevel": [
+        {
+            "tool": "shovel",
+            "level": 1
+        }
+    ],
+    "creativeTab": "westeros_food_blocks_tab",
+    "label": "Apple Basket Slab",
+    "textures": [
+        "crate_block/basket_bottom",
+        "crate_block/basket_apple",
+        "crate_block/basket_side_slab"
+    ]
 }
 ```
 
@@ -83,10 +149,24 @@ Connection-aware wall block.
 
 ```json
 {
-  "blockType": "wall",
-  "textures": [
-    "bottom", "top", "side"
-  ]
+    "blockName": "light_oldtown_brick_engraved_wall",
+    "blockType": "wall",
+    "hardness": 1.5,
+    "stepSound": "stone",
+    "material": "rock",
+    "resistance": 10,
+    "harvestLevel": [
+        {
+            "tool": "pickaxe",
+            "level": 1
+        }
+    ],
+    "creativeTab": "westeros_panelling_carvings_tab",
+    "type": "unconnect:false",
+    "label": "Ashlar Engraved Light Oldtown Wall",
+    "textures": [
+        "ashlar_engraved/light_oldtown/all"
+    ]
 }
 ```
 
@@ -97,9 +177,20 @@ Two-block high door with open/close states.
 
 ```json
 {
-  "blockType": "door",
-  "textures": ["top", "bottom"],
-  "type": "locked:true"
+    "blockName": "northern_wood_door",
+    "blockType": "door",
+    "woodType": "dark_oak",
+    "hardness": 2,
+    "stepSound": "wood",
+    "material": "wood",
+    "resistance": 5,
+    "creativeTab": "westeros_wood_planks_tab",
+    "label": "Northern Wood Door",
+    "textures": [
+        "wood/northern/door_top",
+        "wood/northern/door_bottom"
+    ],
+    "type": "allow-unsupported"
 }
 ```
 
