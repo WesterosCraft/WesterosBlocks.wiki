@@ -13,32 +13,22 @@ The WesterosBlocks system uses a JSON file format we call a **block definition f
 ## Basic Structure
 You can find all the custom block definitions in the `resources/definitions` folder. There are several files here:
 
-- `block_sets.json` where we defined custom block sets
-- `color_maps.json` where custom color maps are defined
-- `block_tags.json` custom block tags
-- `item_tags.json` custom item tags
-- `menu_overrides.json` customize where vanilla minecraft blocks appear in the creative menu
+- `block_sets.json` Where we define custom block sets
+- `color_maps.json` Define custom color tints that can be applied to blocks
+- `block_tags.json` Custom block tags
+- `item_tags.json` Custom item tags
+- `menu_overrides.json` Configure where blocks appear in the creative menu
 
 You will also notice a `blocks/` directory full of json files per custom block, sorted by their block type.
 
-A block definition file has three main sections:
-
-colorMaps: Define custom color tints that can be applied to blocks
-menuOverrides: Configure where blocks appear in the creative menu
-blocks: The main section where you define your custom blocks
-
 Here's a minimal example:
-jsonCopy{
-  "colorMaps": [],
-  "menuOverrides": [],
-  "blocks": [
+```
     {
       "blockName": "my_stone_block",
       "blockType": "solid",
       "label": "My Stone Block",
       "creativeTab": "buildingBlocks",
       "material": "rock",
-      "textures": ["my_block_texture"]
+      "textures": ["my_block/my_block_texture"]
     }
-  ]
-}
+```
