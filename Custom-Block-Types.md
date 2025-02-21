@@ -292,7 +292,7 @@ Block that can play sounds.
   "type": "period:30,random-add:10"
 }
 ```
-```
+
 ### Particle(`particle`)
 Block that can emit particles.
 
